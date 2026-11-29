@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khalis Touati, IT student, data track</title>
+  <meta name="description" content="Online CV and project portfolio of Khalis Touati, second-year computer science student at IUT Annecy, data track. Looking for an internship from April 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("kt-theme"); } catch (e) {}
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-in">
+      <p class="filename">khalis_touati.ipynb <span id="runState">(running…)</span></p>
+      <nav class="nav" aria-label="Sections">
+        <a href="#about" data-nav>About</a>
+        <a href="#experience" data-nav>Experience</a>
+        <a href="#projects" data-nav>Projects</a>
+        <a href="#contact" data-nav>Contact</a>
+      </nav>
+      <div class="top-actions">
+        <button class="btn btn-ghost" id="themeToggle" type="button" aria-pressed="false">Lights off</button>
+        <button class="btn btn-primary" id="openCv" type="button">View my CV<span class="long">&nbsp;(PDF)</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="sheet">
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section" aria-labelledby="t-about">
+      <div class="cell cell-md">
+        <span class="prompt" aria-hidden="true"></span>
+        <div class="md hero">
+          <h1 id="t-about">Khalis Touati</h1>
+          <p class="pitch" id="pitch"></p>
+          <dl class="facts" id="facts"></dl>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See my projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <aside class="note note-tilt-l" data-note="pitch"></aside>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code"><span class="kw">import</span> khalis <span class="kw">as</span> me
+me.skills.plot(kind=<span class="str">"barh"</span>, scale=<span class="num">5</span>)</pre>
+        <aside class="note note-tilt-r" data-note="skills"></aside>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output">
+          <div class="out-head">
+            <p class="out-caption">Technical skills, self-rated from 1 (beginner) to 5 (expert)</p>
+            <button class="tool" type="button" data-toggle-table="skills" aria-pressed="false">Show as table</button>
+          </div>
+          <div id="skillsChart"></div>
+          <div id="skillsTable" hidden></div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code">me.soft_skills()</pre>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output">
+          <table class="df" id="softTable">
+            <thead><tr><th scope="col">skill</th><th scope="col">where it shows</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code">me.languages()   <span class="com"># CEFR scale</span></pre>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output" id="langChart"></div>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code">me.off_the_clock()</pre>
+        <aside class="note note-tilt-r" data-note="interests"></aside>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output"><ul class="interests" id="interests"></ul></div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section" aria-labelledby="t-exp">
+      <div class="cell cell-md">
+        <span class="prompt" aria-hidden="true"></span>
+        <h2 class="md-h2" id="t-exp">Experience and education</h2>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code">me.timeline(start=<span class="num">2022</span>)</pre>
+        <aside class="note note-tilt-l" data-note="timeline"></aside>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output">
+          <div class="out-head">
+            <p class="out-caption">Hover or focus a bar for details. Full list below.</p>
+            <ul class="legend" id="timelineLegend"></ul>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code">me.experience(order=<span class="str">"newest first"</span>)</pre>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output"><ol class="entries" id="expList"></ol></div>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code">me.education()</pre>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output"><ol class="entries" id="eduList"></ol></div>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code">me.references()</pre>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output"><ul class="refs" id="refList"></ul></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section" aria-labelledby="t-projects">
+      <div class="cell cell-md">
+        <span class="prompt" aria-hidden="true"></span>
+        <h2 class="md-h2" id="t-projects">Projects</h2>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code" id="galleryCode" aria-live="polite"></pre>
+        <aside class="note note-tilt-l" data-note="projects"></aside>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output">
+          <div class="filters" role="group" aria-labelledby="fTechLabel">
+            <span class="filters-label" id="fTechLabel">Filter by tool</span>
+            <div class="chips-row" id="fTech"></div>
+          </div>
+          <div class="filters" role="group" aria-labelledby="fTeamLabel">
+            <span class="filters-label" id="fTeamLabel">Work type</span>
+            <div class="chips-row" id="fTeam"></div>
+          </div>
+          <p class="out-caption" id="resultCount" aria-live="polite"></p>
+          <ul class="tiles" id="tiles"></ul>
+          <p class="empty" id="emptyState" hidden>No project matches these filters. <button class="link-btn" type="button" data-clear-filters>Clear all filters</button></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section" aria-labelledby="t-contact">
+      <div class="cell cell-md">
+        <span class="prompt" aria-hidden="true"></span>
+        <h2 class="md-h2" id="t-contact">Contact</h2>
+      </div>
+
+      <div class="cell">
+        <span class="prompt" data-prompt>In [ ]:</span>
+        <pre class="code">me.contact()</pre>
+        <aside class="note note-tilt-r" data-note="contact"></aside>
+        <span class="prompt out" data-out>Out[ ]:</span>
+        <div class="output contact-grid">
+          <ul class="link-list" id="linkList"></ul>
+          <form id="contactForm" class="form" novalidate>
+            <p class="form-title">Send me a message</p>
+            <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+            <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+            <label>Message<textarea name="message" rows="5" required></textarea></label>
+            <p class="form-error" id="formError" role="alert" hidden></p>
+            <button class="btn btn-primary" type="submit">Open in my email app</button>
+            <p class="hint">This site has no server: the button prepares an email to me in your own email app.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>Built by hand with HTML, CSS and JavaScript. No framework, no CMS. Last updated November 2026.</p>
+    </footer>
+  </main>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <dialog class="dialog" id="projectDialog" aria-labelledby="pdTitle">
+    <div class="dialog-inner" id="projectBody"></div>
+  </dialog>
+
+  <dialog class="dialog dialog-cv" id="cvDialog" aria-labelledby="cvTitle">
+    <div class="dialog-inner">
+      <header class="dialog-head">
+        <h2 id="cvTitle">My CV</h2>
+        <div class="dialog-actions">
+          <a class="btn btn-primary" id="cvDownload" download>Download PDF</a>
+          <button class="btn btn-ghost" type="button" data-close>Close</button>
+        </div>
+      </header>
+      <object class="cv-frame" id="cvFrame" type="application/pdf">
+        <p class="cv-fallback">Your browser cannot show the PDF here. <a id="cvFallbackLink" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+      </object>
+    </div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
