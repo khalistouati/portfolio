@@ -16,7 +16,7 @@ The page is designed as an annotated Jupyter notebook: each part of the CV is a 
 
 ## Tech
 
-HTML, CSS and vanilla JavaScript. No framework, no CMS, no build step.
+HTML, CSS and vanilla JavaScript.
 
 ## Structure
 
