@@ -7,15 +7,15 @@
 
 const PROFILE = {
   name: "Khalis Touati",
-  role: "Computer science student, data track",
+  role: "Computer science student, looking for an IT internship",
   pitch:
-    "Second-year computer science student in Annecy, France, specialising in data. I turn raw tables into clear answers with SQL, Excel and Power BI, and I am looking for an 8 to 10-week internship from April 2027.",
+    "Second-year computer science student in Annecy, France. I build applications (C#, Laravel) and work with databases and data (SQL, Excel, Power BI). I am looking for an 8 to 12-week internship in software development, databases or data, from early April to mid-June 2027.",
   location: "Annecy, France",
   email: "khalis.touati@etu.univ-smb.fr",
   github: "https://github.com/khalistouati",
   linkedin: "https://www.linkedin.com/in/khalis-touati",
   cv: "assets/cv/Khalis_TOUATI_CV_EN.pdf",
-  internship: { start: "Apr 2027", length: "8 to 10 weeks" },
+  internship: { start: "Apr 2027", length: "8 to 12 weeks" },
 };
 
 /* Handwritten notes in the margin. Keep them short and personal. */
@@ -24,7 +24,7 @@ const NOTES = {
   skills: "3 out of 5, honestly. I am still a student, and still improving.",
   interests: "Yes, I check the stats after every game. That habit is why I ended up in data.",
   timeline: "Two summers at the hospital taught me more about reliability than any course.",
-  projects: "Start with the yellow one: my favourite, and the most data-heavy.",
+  projects: "Start with the yellow one: my favourite.",
   contact: "I answer quickly, promise.",
 };
 
