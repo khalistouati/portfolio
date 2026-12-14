@@ -9,7 +9,7 @@ const PROFILE = {
   name: "Khalis Touati",
   role: "Computer science student, looking for an IT internship",
   pitch:
-    "Second-year computer science student in Annecy, France. I build applications (C#, Laravel) and work with databases and data (SQL, Excel, Power BI). I am looking for an 8 to 12-week internship in software development, databases or data, from early April to mid-June 2027.",
+    "Second-year computer science student in Annecy, France. I build applications (C#, Laravel) and work with databases and data (SQL, Excel, Power BI). Curious and motivated, I want to bring what I know to a team and learn how real projects run in a company. I am looking for an 8 to 12-week internship in software development, databases or data, from early April to mid-June 2027.",
   location: "Annecy, France",
   email: "khalis.touati@etu.univ-smb.fr",
   github: "https://github.com/khalistouati",
